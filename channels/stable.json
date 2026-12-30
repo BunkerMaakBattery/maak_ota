@@ -2,5 +2,6 @@
   "enabled": false,
   "product": "maak_alpha",
   "schema_version": 1,
-  "soc": "nrf52840"
+  "soc": "nrf52840",
+  "source_branch": "version_1.1"
 }
