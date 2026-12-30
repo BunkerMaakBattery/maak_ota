@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "product": "maak_alpha",
+  "schema_version": 1,
+  "soc": "nrf52840"
+}
