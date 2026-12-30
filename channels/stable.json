@@ -1,7 +1,17 @@
 {
-  "enabled": false,
+  "enabled": true,
+  "filename": "zephyr.signed.bin",
+  "mandatory": false,
+  "mcuboot_version": "1.8.12+0",
   "product": "maak_alpha",
+  "release_notes": [
+    "MAAK firmware 1.8.12.0"
+  ],
   "schema_version": 1,
+  "sha256": "60ccdcd86d14d1783ee490987b000b4f7d9e884df2e59b73959135e8cf91ac90",
+  "size_bytes": 316867,
   "soc": "nrf52840",
-  "source_branch": "version_1.1"
+  "source_branch": "version_1.1",
+  "url": "https://github.com/BunkerMaakBattery/maak_ota/releases/download/version_1.1-v1.8.12.0/zephyr.signed.bin",
+  "version": "1.8.12.0"
 }
