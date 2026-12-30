@@ -4,9 +4,9 @@ This repository distributes signed application updates for MAAK devices over Blu
 
 ## Stable channel
 
-The MAAK app checks [channels/stable.json](channels/stable.json). An `enabled` value of `false` means no update is offered. Release listings alone do not indicate approval for customer rollout.
+The MAAK app selects the hardware branch assigned to the device (for example, `version_1.1`) and reads [channels/stable.json](channels/stable.json) on that branch. The `main` branch is a disabled template. Never fall back to another branch or to the latest GitHub release. An `enabled` value of `false` means no update is offered. Release listings alone do not indicate approval for customer rollout.
 
-When enabled, match `product` and `soc`, compare the four numeric version components, and offer only newer compatible firmware. Download the versioned HTTPS `url` and verify `size_bytes` and the SHA-256 of the entire file before starting the Bluetooth transfer. A missing, invalid or unreachable channel should leave the device unchanged.
+When enabled, match `source_branch`, `product` and `soc` to the device, compare the four numeric version components, and offer only newer compatible firmware. Download the versioned HTTPS `url` and verify `size_bytes` and the SHA-256 of the entire file before starting the Bluetooth transfer. A missing, invalid or unreachable channel should leave the device unchanged.
 
 ## Release files
 
